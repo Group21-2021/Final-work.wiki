@@ -19,3 +19,6 @@ This is our agile project, our group is No.21
 
 ## Gantt chart
 [Gantt chart](https://github.com/Group21-2021/Final-work/blob/main/Gantt%20chart.png)
+
+## Resourse list
+[resource_needs](https://github.com/Group21-2021/Final-work/blob/main/resource_needs(1).docx)
