@@ -12,3 +12,6 @@ This is our agile project, our group is No.21
 [meeting2](https://github.com/Group21-2021/Final-work/blob/main/%7EGroup%20Meeting%20Report%20Week2.docx)
 
 ## Stakeholder Register
+[Stakeholder Register](https://github.com/Group21-2021/Final-work/blob/main/Stakeholder%20Register.pdf)
+
+## 
