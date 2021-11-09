@@ -7,3 +7,8 @@ This is our agile project, our group is No.21
 * Mengze Chen
 * Dazhong Shen 
 
+## Group meeting
+[meeting1](https://github.com/Group21-2021/Final-work/blob/main/%7EGroup%20Meeting%20Report%20Week1.docx)
+[meeting2](https://github.com/Group21-2021/Final-work/blob/main/%7EGroup%20Meeting%20Report%20Week2.docx)
+
+## Stakeholder Register
