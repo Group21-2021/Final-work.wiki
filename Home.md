@@ -16,3 +16,5 @@ This is our agile project, our group is No.21
 
 ## Persona
 [Persona](https://github.com/Group21-2021/Final-work/blob/main/persona.pdf)
+
+## [Gantt chart](https://github.com/Group21-2021/Final-work/blob/main/Gantt%20chart.png)
