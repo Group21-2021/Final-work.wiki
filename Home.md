@@ -8,9 +8,10 @@ This is our agile project, our group is No.21
 * Dazhong Shen 
 
 ## Group meeting
-[meeting1](https://github.com/Group21-2021/Final-work/blob/main/%7EGroup%20Meeting%20Report%20Week1.docx)
-[meeting2](https://github.com/Group21-2021/Final-work/blob/main/%7EGroup%20Meeting%20Report%20Week2.docx)
-
+[meeting1](1)(https://github.com/Group21-2021/Final-work/blob/main/%7EGroup%20Meeting%20Report%20Week1.docx)
+          (2)(https://ufile.io/acq3g7wa)
+[meeting2](1)(https://github.com/Group21-2021/Final-work/blob/main/%7EGroup%20Meeting%20Report%20Week2.docx)
+          (2)(https://ufile.io/bv4uffvb)
 ## Stakeholder Register
 [Stakeholder Register](https://github.com/Group21-2021/Final-work/blob/main/Stakeholder%20Register.pdf)
 
